@@ -1,0 +1,12 @@
+{
+  "name": "pot-qwen-mt-bailian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pot translation plugin for Alibaba Cloud Model Studio Qwen-MT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "release": "npm run check && npm run build"
+  },
+  "license": "MIT"
+}
