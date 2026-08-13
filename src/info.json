@@ -1,0 +1,92 @@
+{
+  "id": "plugin.com.pot-app.qwen-mt-bailian",
+  "plugin_type": "translate",
+  "icon": "icon.svg",
+  "display": "Qwen-MT 百炼",
+  "homepage": "https://github.com/qingye060324/pot-qwen-mt-bailian",
+  "needs": [
+    {
+      "key": "apiKey",
+      "display": "API Key",
+      "type": "input"
+    },
+    {
+      "key": "apiUrl",
+      "display": "API URL（留空使用百炼北京公共地址）",
+      "type": "input"
+    },
+    {
+      "key": "model",
+      "display": "模型",
+      "type": "select",
+      "options": {
+        "qwen-mt-flash": "qwen-mt-flash（默认/快速）",
+        "qwen-mt-plus": "qwen-mt-plus（高质量）",
+        "qwen-mt-lite": "qwen-mt-lite（经济）",
+        "qwen-mt-turbo": "qwen-mt-turbo（旧版/不推荐）"
+      }
+    },
+    {
+      "key": "scene",
+      "display": "翻译场景",
+      "type": "select",
+      "options": {
+        "general": "通用准确（默认）",
+        "concise": "日常简洁",
+        "it": "软件与 IT",
+        "academic": "学术科研",
+        "business": "商务公文",
+        "subtitle": "字幕口语",
+        "literature": "文学翻译",
+        "localization": "软件本地化",
+        "custom": "自定义提示词"
+      }
+    },
+    {
+      "key": "customPrompt",
+      "display": "自定义场景提示词（选择自定义时生效）",
+      "type": "input"
+    },
+    {
+      "key": "terms",
+      "display": "术语表 JSON（可选）",
+      "type": "input"
+    }
+  ],
+  "language": {
+    "auto": "auto",
+    "zh_cn": "zh_cn",
+    "zh_tw": "zh_tw",
+    "en": "en",
+    "ja": "ja",
+    "ko": "ko",
+    "fr": "fr",
+    "es": "es",
+    "ru": "ru",
+    "de": "de",
+    "it": "it",
+    "tr": "tr",
+    "pt_pt": "pt_pt",
+    "pt_br": "pt_br",
+    "vi": "vi",
+    "id": "id",
+    "th": "th",
+    "ms": "ms",
+    "ar": "ar",
+    "hi": "hi",
+    "mn_cy": "mn_cy",
+    "mn_mo": "mn_mo",
+    "km": "km",
+    "nb_no": "nb_no",
+    "nn_no": "nn_no",
+    "fa": "fa",
+    "nl": "nl",
+    "pl": "pl",
+    "uk": "uk",
+    "cs": "cs",
+    "sv": "sv",
+    "da": "da",
+    "fi": "fi",
+    "he": "he"
+  }
+}
